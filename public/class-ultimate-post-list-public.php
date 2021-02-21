@@ -3,12 +3,12 @@
 /**
  * The public-facing functionality of the plugin.
  *
- * @link	   http://stehle-internet.de/
+ * @link	   https://www.kybernetik-services.com
  * @since	  1.0.0
  *
  * @package	Ultimate_Post_List
  * @subpackage Ultimate_Post_List/public
- * @author	 Martin Stehle <shop@stehle-internet.de>
+ * @author	 Kybernetik Services <wordpress@kybernetik.com.de>
  */
 class Ultimate_Post_List_Public {
 

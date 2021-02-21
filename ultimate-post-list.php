@@ -1,7 +1,7 @@
 <?php
 
 /**
- * @link              http://stehle-internet.de/
+ * @link              https://www.kybernetik-services.com
  * @since             1.0.0
  * @package           Ultimate_Post_List
  *
@@ -9,11 +9,11 @@
  * Plugin Name:       Ultimate Post List
  * Plugin URI:        http://wordpress.org/plugins/ultimate-post-list/
  * Description:       Make up custom-tailored preview lists of the contents easily and place them in widget areas and post contents.
- * Version:           5.2.2
+ * Version:           5.2.3
  * Requires at least: 4.0
  * Requires PHP:      5.2
- * Author:            Martin Stehle
- * Author URI:        http://stehle-internet.de/
+ * Author:            Kybernetik Services
+ * Author URI:        https://www.kybernetik-services.com/?utm_source=wordpress_org&utm_medium=plugin&utm_campaign=ultimate-post-list&utm_content=author
  * License:           GPL-2.0+
  * License URI:       http://www.gnu.org/licenses/gpl-2.0.txt
  * Text Domain:       ultimate-post-list

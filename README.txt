@@ -1,11 +1,11 @@
 === Ultimate Post List ===
-Contributors: Hinjiriyo
-Donate link: https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=KMNHCY3MZ6D2N
+Contributors: kybernetikservices, Hinjiriyo
+Donate link: https://www.paypal.com/donate?hosted_button_id=FJ5D2E6DV9LBE
 Tags: authors, avatars, css, featured image, first image, grid, list, options, shortcode, thumbnail, widget, load more
 Requires at least: 4.0
 Requires PHP: 5.2
-Tested up to: 5.6
-Stable tag: 5.2.2
+Tested up to: 5.6.1
+Stable tag: 5.2.3
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -260,6 +260,10 @@ directory
 4. Example of an Ultimate Post List widget with avatars of the post authors as thumbnails
 
 == Changelog ==
+
+= 5.2.3 =
+* new branding
+* Tested successfully with WordPress 5.6.1
 
 = 5.2.2 =
 * Revised link text for posts with no title
