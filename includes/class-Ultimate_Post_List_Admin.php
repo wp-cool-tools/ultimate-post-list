@@ -377,6 +377,9 @@ class Ultimate_Post_List_Admin {
 	 *
 	 */
 	public function print_infos () {
+		printf( "<h3>%s</h3>\n", esc_html__( 'Do you need more options?', 'ultimate-post-list' ) );
+		printf( "<p><a href=\"https://www.kybernetik-services.com/shop/wordpress/plugin/ultimate-post-list-pro/?utm_source=wordpress_org&utm_medium=plugin&utm_campaign=ultimate-post-list&utm_content=update-notice\" target=\"_blank\">%s</a></p>\n", esc_html__( 'Get the Pro version.', 'ultimate-post-list' ) );
+
 		$link = sprintf( '<a href="https://wordpress.org/support/view/plugin-reviews/ultimate-post-list" target=\"_blank\">%s</a>', esc_html__( 'Reviews', 'ultimate-post-list' ) );
 		printf( "<h3>%s</h3>\n", esc_html__( 'Do you like the plugin?', 'ultimate-post-list' ) );
 		printf( "<p>%s</p>\n", sprintf( esc_html__( 'Rate it on %s.', 'ultimate-post-list' ), $link ) );

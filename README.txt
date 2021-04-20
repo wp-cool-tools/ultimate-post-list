@@ -1,11 +1,11 @@
 === Ultimate Post List ===
 Contributors: kybernetikservices, Hinjiriyo
-Donate link: https://www.paypal.com/donate?hosted_button_id=FJ5D2E6DV9LBE
+Donate link: https://www.paypal.com/donate?hosted_button_id=NSEQX73VHXKS8
 Tags: authors, avatars, css, featured image, first image, grid, list, options, shortcode, thumbnail, widget, load more
 Requires at least: 4.0
 Requires PHP: 5.2
-Tested up to: 5.6.1
-Stable tag: 5.2.3
+Tested up to: 5.7
+Stable tag: 5.2.4
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -25,7 +25,7 @@ The plugin Ultimate Post List for WordPress gives you an easy-to-use toolbox to 
 
 You can switch between a **vertical list layout** or a **responsive grid layout**. A few options help you to get a nice layout without any need to code.
 
-You can **filter** the posts by their **post type** "Post" or/and "Page" and by multiple **categories**.
+You can **filter** the posts by their **post type** "Post" or/and "Page" and by multiple **categories**. For filtering by custom post types check out [Ultimate Post List Pro](https://www.kybernetik-services.com/shop/wordpress/plugin/ultimate-post-list-pro/?utm_source=wordpress_org&utm_medium=plugin&utm_campaign=ultimate-post-list&utm_content=update-notice-readme).
 
 You can switch on a **"Load more posts"** link or button which loads further posts without leaving the page. Its text is controlled easily for you.
 
@@ -147,6 +147,10 @@ The free version of Ultimate Post List offers you many options to type and click
         * Right item margin in px
 
 
+= Additional options in the Pro version =
+
+The Pro version has all the options of the free version and many additional options for layouts, numbered lists, colors, custom post types and much more. [Go to Ultimate Post List Pro](https://www.kybernetik-services.com/shop/wordpress/plugin/ultimate-post-list-pro/?utm_source=wordpress_org&utm_medium=plugin&utm_campaign=ultimate-post-list&utm_content=update-notice-readme).
+
 == Frequently Asked Questions ==
 
 = Useful hints for developers =
@@ -261,9 +265,15 @@ directory
 
 == Changelog ==
 
+= 5.2.4 =
+* const names standardized
+* added autoload class
+* Tested successfully with WordPress 5.7.1
+
 = 5.2.3 =
 * new branding
-* Tested successfully with WordPress 5.6.1
+* Tested successfully with WordPress 5.6.2
+* Tested successfully with WordPress 5.7
 
 = 5.2.2 =
 * Revised link text for posts with no title
@@ -313,6 +323,7 @@ directory
 * Fixed wrong screenshot of the shortcode box
 * Updated translations
 * Updated screenshot of Edit Page
+* New in the Pro version: Support of shortcodes in post excerpts
 
 = 4.4.0 =
 * Added option to use only except fields as the source for excerpts
@@ -329,6 +340,7 @@ directory
 * Added options for excerpts
 * Fixed wrong checkbox default values
 * Fixed erroneous breaks in narrow lists
+* Introduced in Pro version: [Numbered lists](https://www.kybernetik-services.com/shop/wordpress/plugin/ultimate-post-list-pro/?utm_source=wordpress_org&utm_medium=plugin&utm_campaign=ultimate-post-list&utm_content=update-notice-readme)
 * Updated translations
 * Updated screenshot of Edit Page
 
@@ -353,6 +365,7 @@ directory
 
 = 4.1 =
 * Added option to display the text next to the thumbnail instead of floating around  it
+* Added new function upl_print_list() to call a list in PHP code
 * Updated translations
 * Tested successfully with WordPress 4.9.4
 

@@ -128,4 +128,7 @@ if ( current_user_can( 'import' ) ) {
 					esc_html__( 'To import all Ultimate Post Lists in the XML file go to %s and follow the instructions on that page.', 'ultimate-post-list' ),
 					$text_target_import
 				); ?></p>
+				<h2><?php esc_html_e( 'Do you need more options?', 'ultimate-post-list' ); ?></h2>
+				<p><a href="https://www.kybernetik-services.com/shop/wordpress/plugin/ultimate-post-list-pro/?utm_source=wordpress_org&utm_medium=plugin&utm_campaign=ultimate-post-list&utm_content=update-notice" target="_blank"><?php esc_html_e( 'Get the Pro version.', 'ultimate-post-list' ); ?></a></p>
+
 <?php include_once( 'section-footer.php' ); ?>

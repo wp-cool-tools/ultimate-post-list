@@ -22,6 +22,7 @@
 				esc_html_e( 'Do you like the plugin?', 'ultimate-post-list' ); ?>
 				<?php printf( esc_html__( 'Rate it on %s.', 'ultimate-post-list' ), $link );
 				?></p>
+				<p>&copy; <?php echo date( 'Y' );?> <a href="https://www.kybernetik-services.com/?utm_source=wordpress_org&utm_medium=plugin&utm_campaign=ultimate-post-list&utm_content=copyright-notice">Kybernetik Services</a>, Berlin, Germany</p>
 			</div><!-- .upl_content -->
 		</div><!-- #upl_footer -->
 	</div><!-- .upl_wrapper -->
