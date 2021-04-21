@@ -5,7 +5,7 @@ Tags: authors, avatars, css, featured image, first image, grid, list, options, s
 Requires at least: 4.0
 Requires PHP: 5.2
 Tested up to: 5.7
-Stable tag: 5.2.4
+Stable tag: 5.2.5
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -264,6 +264,9 @@ directory
 4. Example of an Ultimate Post List widget with avatars of the post authors as thumbnails
 
 == Changelog ==
+
+= 5.2.5 =
+* fixed widget was not showing in admin area
 
 = 5.2.4 =
 * const names standardized

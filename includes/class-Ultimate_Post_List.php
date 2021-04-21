@@ -83,7 +83,18 @@ class Ultimate_Post_List {
 	 */
 	private function load_dependencies() {
 
-		// initiate loader instance
+        /**
+         * Register widget on init
+         *
+         * @since	1.0.0
+         * @access	public
+         */
+        function register_ultimate_post_list_widget () {
+            register_widget( 'Ultimate_Post_List_Widget' );
+        }
+        add_action( 'widgets_init', 'register_ultimate_post_list_widget', 1 );
+
+        // initiate loader instance
 		$this->loader = new Ultimate_Post_List_Loader();
 
 	}

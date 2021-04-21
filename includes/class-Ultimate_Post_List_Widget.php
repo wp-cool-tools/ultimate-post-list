@@ -12,7 +12,7 @@ class Ultimate_Post_List_Widget extends WP_Widget {
 
 	function __construct() {
 		$this->plugin_slug				= 'ultimate-post-list';
-		$this->plugin_version			= '5.2.4';
+		$this->plugin_version			= '5.2.5';
 		
 		$widget_ops = array( 'classname' => $this->plugin_slug, 'description' => __( 'List of your site&#8217;s posts as configured with Ultimate Post List.', 'ultimate-post-list' ) );
 		parent::__construct( $this->plugin_slug, __( 'Ultimate Post List', 'ultimate-post-list' ), $widget_ops );
@@ -145,7 +145,7 @@ class Ultimate_Post_List_Widget extends WP_Widget {
 		$widget_title	= ( isset( $instance[ 'title' ] ) ) ? $instance[ 'title' ]	: '';
 		$list_id = ( isset( $instance[ 'list_id' ] ) )	? absint( $instance[ 'list_id' ] )	: 0;
 		// more values here....
-	
+
 		$lists = get_posts( 
 			array(
 				'posts_per_page'   => -1,
@@ -185,14 +185,3 @@ class Ultimate_Post_List_Widget extends WP_Widget {
 	}
 
 }
-
-/**
- * Register widget on init
- *
- * @since	1.0.0
- * @access	public
- */
-function register_ultimate_post_list_widget () {
-	register_widget( 'Ultimate_Post_List_Widget' );
-}
-add_action( 'widgets_init', 'register_ultimate_post_list_widget', 1 );
