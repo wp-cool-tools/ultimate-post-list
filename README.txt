@@ -266,6 +266,7 @@ directory
 == Changelog ==
 
 = 5.2.6 =
+* fixed error on loading help page
 * fixed not loading JS files anymore
 * added minified JS files to improve loading time
 

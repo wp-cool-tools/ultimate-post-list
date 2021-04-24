@@ -398,7 +398,7 @@ class Ultimate_Post_List_Admin {
 		}
 
 		// stylesheets for the admin pages
-		wp_enqueue_style( $this->plugin_slug, plugin_dir_url( __FILE__ ) . 'css/ultimate-post-list-admin.css', array(), $this->plugin_version, 'all' );
+		wp_enqueue_style( $this->plugin_slug, UPL_URL . '/admin/css/ultimate-post-list-admin.css', array(), $this->plugin_version, 'all' );
 		
 		// stylesheets for the color pickers
 		wp_enqueue_style( 'wp-color-picker' );
@@ -656,7 +656,7 @@ class Ultimate_Post_List_Admin {
 	public function print_help_page() {
 
 		// print page
-		include_once( 'partials/page-overview.php' );
+		include_once( UPL_ROOT . 'admin/partials/page-overview.php' );
 
 	}
 
