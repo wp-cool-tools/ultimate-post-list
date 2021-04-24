@@ -418,7 +418,7 @@ class Ultimate_Post_List_Admin {
 		}
 
 		// scripts for the admin pages
-		wp_enqueue_script( $this->plugin_slug, plugin_dir_url( __FILE__ ) . 'js/ultimate-post-list-admin.js', array( 'jquery' ), $this->plugin_version, false );
+		wp_enqueue_script( $this->plugin_slug, UPL_URL . 'admin/js/ultimate-post-list-admin.min.js', array( 'jquery' ), $this->plugin_version, false );
 
 		// scripts for the color pickers
 		wp_enqueue_script( 'wp-color-picker' );

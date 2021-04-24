@@ -181,7 +181,7 @@ class Ultimate_Post_List_Public {
 		// load JS script
 		wp_enqueue_script(
 			self::$plugin_slug,
-			plugin_dir_url( __FILE__ ) . 'js/ultimate-post-list-public.js',
+            UPL_URL . 'public/js/ultimate-post-list-public.min.js',
 			array( 'jquery' ),
 			self::$plugin_version,
 			false 
@@ -206,7 +206,7 @@ class Ultimate_Post_List_Public {
 	 */
 	public static function upl_shortcode_handler( $user_atts ) {
 		
-		// initialize shortcode attributs
+		// initialize shortcode attributes
 		$valid_atts = array(
 			'id' => 0,
 			'list_title' => '',

@@ -1,18 +1,17 @@
 jQuery( document ).ready( function ( $ ) {
 	$( document ).on( 'click', '.upl-list-button', function( e ) {
-		
 		// set vars
-		var ulist_id		= this.id.match( /[0-9]+/ );
-		var container_id	= '#upl-list-' + ulist_id;
-		var form_id			= '#upl-list-' + ulist_id + '-form';
-		var button_id		= '#upl-list-' + ulist_id + '-button';
-		var spinner_id		= '#upl-list-' + ulist_id + '-spinner';
-		var message_id		= '#upl-list-' + ulist_id + '-no-more-label';
+		const ulist_id     = this.id.match(/[0-9]+/);
+		const container_id = '#upl-list-' + ulist_id;
+		const form_id	   = '#upl-list-' + ulist_id + '-form';
+		const button_id	   = '#upl-list-' + ulist_id + '-button';
+		const spinner_id   = '#upl-list-' + ulist_id + '-spinner';
+		const message_id   = '#upl-list-' + ulist_id + '-no-more-label';
 		
 		// feedback: hide waiting symbol, disable submit button
 		$( spinner_id ).show();
 		$( button_id ).attr( 'disabled', true );
-		
+
 		// parameters for POST
 		data = {
 			action: 'upl_ajax_load_more',
