@@ -4,7 +4,7 @@ Donate link: https://www.paypal.com/donate?hosted_button_id=NSEQX73VHXKS8
 Tags: authors, avatars, css, featured image, first image, grid, list, options, shortcode, thumbnail, widget, load more
 Requires at least: 4.0
 Requires PHP: 5.2
-Tested up to: 5.7
+Tested up to: 5.8
 Stable tag: 5.2.6
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
@@ -146,10 +146,17 @@ The free version of Ultimate Post List offers you many options to type and click
         * Left item margin in px
         * Right item margin in px
 
-
 = Additional options in the Pro version =
 
 The Pro version has all the options of the free version and many additional options for layouts, numbered lists, colors, custom post types and much more. [Go to Ultimate Post List Pro](https://www.kybernetik-services.com/shop/wordpress/plugin/ultimate-post-list-pro/?utm_source=wordpress_org&utm_medium=plugin&utm_campaign=ultimate-post-list&utm_content=update-notice-readme).
+
+Pro users get premium support whilst free support is offered in the WordPress forums in our spare time.
+
+= Support =
+
+Support for this plugin will be provided in the form of Product Support. This means that we intend to fix any confirmed bugs, listen to ideas for this plugin and improve the user experience when enhancements are identified and can reasonably be accommodated.
+
+Pro users get premium support whilst free support is offered in the WordPress forums in our spare time. If you are having trouble with this plugin in your particular installation of WordPress, we will not be able to help you troubleshoot the problem.
 
 == Frequently Asked Questions ==
 
@@ -269,6 +276,7 @@ directory
 * fixed error on loading help page
 * fixed not loading JS files anymore
 * added minified JS files to improve loading time
+* added compatibility with WordPress 5.8
 
 = 5.2.5 =
 * fixed widget was not showing in admin area
