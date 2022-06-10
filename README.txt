@@ -4,7 +4,7 @@ Donate link: https://www.paypal.com/donate?hosted_button_id=NSEQX73VHXKS8
 Tags: authors, avatars, css, featured image, first image, grid, list, options, shortcode, thumbnail, widget, load more
 Requires at least: 4.0
 Requires PHP: 5.2
-Tested up to: 5.8
+Tested up to: 6.0
 Stable tag: 5.2.6
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
@@ -277,6 +277,7 @@ directory
 * fixed not loading JS files anymore
 * added minified JS files to improve loading time
 * added compatibility with WordPress 5.8
+* tested successfully with WordPress 6.0
 
 = 5.2.5 =
 * fixed widget was not showing in admin area
@@ -284,7 +285,7 @@ directory
 = 5.2.4 =
 * const names standardized
 * added autoload class
-* Tested successfully with WordPress 5.7.1
+* tested successfully with WordPress 5.7.1
 
 = 5.2.3 =
 * new branding
