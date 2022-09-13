@@ -9,7 +9,7 @@
  * Plugin Name:       Ultimate Post List
  * Plugin URI:        http://wordpress.org/plugins/ultimate-post-list/
  * Description:       Make up custom-tailored preview lists of the contents easily and place them in widget areas and post contents.
- * Version:           5.2.7
+ * Version:           5.2.7.1
  * Requires at least: 4.0
  * Requires PHP:      5.2
  * Author:            Kybernetik Services
@@ -29,7 +29,7 @@ if ( ! defined( 'WPINC' ) ) {
  * The constants for this plugin
  */
 const UPL_NAME = 'Ultimate Post List';
-const UPL_VERSION = '5.2.7';
+const UPL_VERSION = '5.2.7.1';
 define( 'UPL_ROOT', plugin_dir_path( __FILE__ ) );
 define( 'UPL_URL', plugin_dir_url( __FILE__ ) );
 define( 'UPL_ROOT_FILE', plugin_basename( __FILE__ ) );

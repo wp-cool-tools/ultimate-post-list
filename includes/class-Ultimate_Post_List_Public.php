@@ -398,17 +398,8 @@ class Ultimate_Post_List_Public {
 			);
 		}
 
-        echo '<pre>';
-        print_r( $list_settings );
-        echo '</pre>';
-
 		// set query parameters
 		$query_args = self::get_query_args( $list_settings );
-
-        echo '<pre>';
-        print_r( $query_args );
-        echo '</pre>';
-
 
         // run the query
 		$r = new WP_Query( apply_filters( 'upl_list_args', $query_args ) );
