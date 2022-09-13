@@ -5,7 +5,7 @@ Tags: authors, avatars, css, featured image, first image, grid, list, options, s
 Requires at least: 4.0
 Requires PHP: 5.2
 Tested up to: 6.0
-Stable tag: 5.2.6
+Stable tag: 5.2.7
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -271,6 +271,9 @@ directory
 4. Example of an Ultimate Post List widget with avatars of the post authors as thumbnails
 
 == Changelog ==
+
+= 5.2.7 =
+* fixed pages won't be listed (thanks to @brvnbld; https://wordpress.org/support/topic/pages-not-showing-in-the-list/)
 
 = 5.2.6 =
 * fixed error on loading help page

@@ -304,6 +304,7 @@ class Ultimate_Post_List_Public {
 			'order'				=> $list_settings[ 'posts_order_direction' ][ 0 ],
 			'orderby'			=> $list_settings[ 'posts_order_by' ][ 0 ],
 			'posts_per_page'	=> $list_settings[ 'number_posts' ],
+            'post_type'         => $list_settings[ 'post_type' ]
 		);
 		
 		/* 
@@ -396,11 +397,20 @@ class Ultimate_Post_List_Public {
 				$list_settings[ 'list_title' ]
 			);
 		}
-		
+
+        echo '<pre>';
+        print_r( $list_settings );
+        echo '</pre>';
+
 		// set query parameters
 		$query_args = self::get_query_args( $list_settings );
-		
-		// run the query
+
+        echo '<pre>';
+        print_r( $query_args );
+        echo '</pre>';
+
+
+        // run the query
 		$r = new WP_Query( apply_filters( 'upl_list_args', $query_args ) );
 
 		#printf( '<pre>found_posts: %s</pre>', var_export( $r->found_posts, true ) );
