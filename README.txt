@@ -4,7 +4,7 @@ Donate link: https://www.paypal.com/donate?hosted_button_id=NSEQX73VHXKS8
 Tags: authors, avatars, css, featured image, first image, grid, list, options, shortcode, thumbnail, widget, load more
 Requires at least: 4.0
 Requires PHP: 5.2
-Tested up to: 6.5
+Tested up to: 6.6
 Stable tag: 5.2.7.1
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
@@ -268,7 +268,7 @@ directory
 
 == Screenshots ==
 
-1. The edit page of an Ultimate Post List in english language
+1. The edit page of the Ultimate Post List in english language
 2. The widget form of an Ultimate Post List in english language
 3. Examples of Ultimate Post Lists on one page: lists as content and as widgets
 4. Example of an Ultimate Post List widget with avatars of the post authors as thumbnails
@@ -276,7 +276,7 @@ directory
 == Changelog ==
 
 = 5.2.7.1 =
-* fixed debugging information were shown
+* fixed debugging information where it is shown
 
 = 5.2.7 =
 * fixed pages won't be listed (thanks to @brvnbld; https://wordpress.org/support/topic/pages-not-showing-in-the-list/)
@@ -289,7 +289,7 @@ directory
 * tested successfully with WordPress 6.0
 
 = 5.2.5 =
-* fixed widget was not showing in admin area
+* fixed widget was not shown in the admin area
 
 = 5.2.4 =
 * const names standardized
