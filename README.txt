@@ -36,7 +36,7 @@ You can clone (duplicate, copy) every list with a single click on the action lin
 The plugin is available in English, German (Deutsch) and Greek (Ελληνικά). It does not collect any personal data, so it is ready for EU General Data Protection Regulation (GDPR) compliance.
 
 = Demo =
-You want to test Ultimate Post List before installing on your site? Try it out on your individual and free dummy site and [click here](https://demo.tastewp.com/ultimate-post-list).
+You want to test Ultimate Post List before installing on your site? Try it out on your individual and free WordPress playground and [click here](https://wordpress.org/plugins/ultimate-post-list/?preview=1).
 
 = Options you can set =
 
@@ -268,8 +268,8 @@ directory
 
 == Screenshots ==
 
-1. The edit page of the Ultimate Post List in english language
-2. The widget form of an Ultimate Post List in english language
+1. The edit page of the Ultimate Post List in English language
+2. The widget form of an Ultimate Post List in English language
 3. Examples of Ultimate Post Lists on one page: lists as content and as widgets
 4. Example of an Ultimate Post List widget with avatars of the post authors as thumbnails
 
