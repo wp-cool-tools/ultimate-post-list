@@ -1,7 +1,7 @@
 === Ultimate Post List ===
 Contributors: kybernetikservices,wpcooltools, Hinjiriyo
 Donate link: https://www.paypal.com/donate?hosted_button_id=NSEQX73VHXKS8
-Tags: authors, avatars, css, featured image, first image, grid, list, options, shortcode, thumbnail, widget, load more
+Tags: post list, shortcode, widget, featured image, load more
 Requires at least: 4.0
 Requires PHP: 5.2
 Tested up to: 7.0
