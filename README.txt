@@ -276,6 +276,7 @@ directory
 == Changelog ==
 
 = 5.2.8 =
+* fixed "_load_textdomain_just_in_time was called incorrectly"
 * removed load_plugin_textdomain()
 * deleted with the plugin shipped language files
 * switched loading language files from [GlotPress](https://translate.wordpress.org/projects/wp-plugins/ultimate-post-list/)

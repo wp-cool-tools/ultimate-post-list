@@ -183,7 +183,7 @@ class Ultimate_Post_List {
 	}
 
 	/**
-	 * Run the loader to execute all of the hooks with WordPress.
+	 * Run the loader to execute all the hooks with WordPress.
 	 *
 	 * @since    1.0.0
 	 */
@@ -211,16 +211,6 @@ class Ultimate_Post_List {
 	 */
 	public function get_plugin_slug() {
 		return $this->plugin_slug;
-	}
-
-	/**
-	 * The reference to the class that orchestrates the hooks with the plugin.
-	 *
-	 * @since     1.0.0
-	 * @return    Ultimate_Post_List_Loader    Orchestrates the hooks of the plugin.
-	 */
-	public function get_loader() {
-		return $this->loader;
 	}
 
 	/**
